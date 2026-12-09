@@ -1073,3 +1073,9 @@
 2026-12-08 15:46:56  [i] roistat: не удалось разобрать ответ. Сырой ответ (для отладки): {"status": "error", "error": "access_denied", "description": "У вас нет прав доступа к этому разделу."}
 2026-12-08 15:46:56  [+] site: {'referrals_day': 0}
 2026-12-08 15:46:56  [=] Готово. Соцсетей собрано: 3. История: /home/runner/work/smm-dashboard/smm-dashboard/data/metrics_history.csv
+2026-12-09 18:14:38  [+] vk: {'subscribers': 23563}
+2026-12-09 18:14:39  [-] telegram: пропущено — tgstat: no_active_subscription
+2026-12-09 18:14:40  [+] youtube: {'subscribers': 92400, 'views_total': 28503293, 'content_total': 820}
+2026-12-09 18:14:41  [i] roistat: не удалось разобрать ответ. Сырой ответ (для отладки): {"status": "error", "error": "access_denied", "description": "У вас нет прав доступа к этому разделу."}
+2026-12-09 18:14:41  [+] site: {'referrals_day': 0}
+2026-12-09 18:14:41  [=] Готово. Соцсетей собрано: 3. История: /home/runner/work/smm-dashboard/smm-dashboard/data/metrics_history.csv
