@@ -1138,3 +1138,9 @@
 2026-12-19 10:14:14  [+] youtube: {'subscribers': 92400, 'views_total': 28603450, 'content_total': 824}
 2026-12-19 10:14:40  [-] site: пропущено — The read operation timed out
 2026-12-19 10:14:40  [=] Готово. Соцсетей собрано: 2. История: /home/runner/work/smm-dashboard/smm-dashboard/data/metrics_history.csv
+2026-12-20 10:18:39  [+] vk: {'subscribers': 23573}
+2026-12-20 10:18:40  [-] telegram: пропущено — tgstat: no_active_subscription
+2026-12-20 10:18:40  [+] youtube: {'subscribers': 92400, 'views_total': 28610723, 'content_total': 824}
+2026-12-20 10:18:41  [i] roistat: не удалось разобрать ответ. Сырой ответ (для отладки): {"status": "error", "error": "access_denied", "description": "У вас нет прав доступа к этому разделу."}
+2026-12-20 10:18:41  [+] site: {'referrals_day': 0}
+2026-12-20 10:18:41  [=] Готово. Соцсетей собрано: 3. История: /home/runner/work/smm-dashboard/smm-dashboard/data/metrics_history.csv
